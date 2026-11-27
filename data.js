@@ -159,19 +159,6 @@ const PORTFOLIO = {
             ],
         },
         {
-            title: "pTunnel",
-            description: "Tunneling utility",
-            url: "#",
-            priv: true,
-            tech: ["go", "2024", "private"],
-            year: "24",
-            images: [],
-            colors: [
-                "rgba(255, 105, 180, 0.2)",
-                "rgba(173, 255, 47, 0.16)",
-            ],
-        },
-        {
             title: "ctube",
             description: "YT player for CC:Tweaked",
             url: "https://github.com/timuzkas/ctube",
@@ -210,18 +197,6 @@ const PORTFOLIO = {
             ],
         },
         {
-            title: "diaro",
-            description: "Language learning app",
-            url: "https://github.com/timuzkas/diara",
-            tech: ["ts", "2025"],
-            year: "25",
-            images: [],
-            colors: [
-                "rgba(173, 255, 47, 0.2)",
-                "rgba(93, 92, 255, 0.18)",
-            ],
-        },
-        {
             title: "tlog",
             description: "Minimal log library with tracing",
             url: "https://github.com/timuzkas/tlog",
@@ -256,18 +231,6 @@ const PORTFOLIO = {
                 "rgba(173, 255, 47, 0.2)",
                 "rgba(255, 54, 208, 0.16)",
             ],
-        },
-        {
-            title: "x16-PRos",
-            description: "Implemented malloc in it.",
-            url: "https://github.com/PRoX2011/x16-PRos",
-            tech: ["asm", "2026"],
-            year: "26",
-            images: [],
-            colors: [
-                "rgba(0, 170, 255, 0.2)",
-                "rgba(255, 180, 0, 0.16)",
-            ],
-        },
+        }
     ],
 };
